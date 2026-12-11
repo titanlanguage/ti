@@ -1,0 +1,86 @@
+# TITAN Proprietary Binary Distribution License
+
+Copyright (c) 2026 Nourddine Bakour. All rights reserved.
+
+## 1. Ownership & Intellectual Property
+
+TITAN is proprietary, closed-source software exclusively owned by Nourddine Bakour.
+
+The proprietary TITAN software includes, but is not limited to:
+
+- The compiled `titan.exe` executable and its associated binary components.
+- The `.ti` language runtime and execution environment.
+- Native C++20 engines and internal implementation components.
+- The TITAN MCP server and associated integration components.
+- Official documentation, manuals, and proprietary development tools.
+
+All rights, title, and interest in the proprietary TITAN software, including its source code, architecture, implementation, and associated intellectual property, remain exclusively with Nourddine Bakour.
+
+No source code license or ownership rights are granted under this license.
+
+## 2. User-Created Programs and Files
+
+Programs, scripts, source files, and other original content independently created by users using the TITAN programming language are not owned by Nourddine Bakour merely because they are written in `.ti` or executed using TITAN.
+
+Users retain ownership of their original programs and the intellectual property rights associated with them.
+
+Users are permitted to create, modify, use, and distribute their own `.ti` programs, subject to applicable laws and third-party rights.
+
+This section does not grant users any ownership rights over the TITAN runtime, executable, engines, MCP server, documentation, or other proprietary TITAN components.
+
+## 3. Permitted Use
+
+Subject to compliance with this license, you are granted a non-exclusive, revocable, non-transferable, royalty-free license to:
+
+- Download and install the unmodified `titan.exe` binary.
+- Execute and use TITAN for personal, educational, evaluation, and software development purposes.
+- Write, execute, debug, and develop programs using the `.ti` programming language.
+- Use TITAN through its CLI and MCP interfaces, including integration with AI coding agents.
+- Read and reference the official TITAN documentation for permitted use of the software.
+
+This license applies only to the permitted use of the distributed binary and does not grant access to, or rights over, the proprietary source code.
+
+## 4. Restrictions
+
+You may NOT:
+
+- Reverse engineer, decompile, disassemble, or attempt to reconstruct the proprietary source code or internal implementation of TITAN, except to the extent such restrictions are prohibited by applicable law.
+- Modify, patch, alter, or create derivative versions of the proprietary TITAN executable or its components.
+- Redistribute, resell, sublicense, lease, or commercially repackage the TITAN binary or proprietary components without prior written permission from Nourddine Bakour.
+- Remove, alter, or obscure copyright notices, trademarks, or proprietary notices.
+- Claim ownership of TITAN or represent the proprietary TITAN software as your own product.
+- Publish or distribute proprietary TITAN source code or internal implementation materials without prior written authorization.
+
+These restrictions do not prohibit users from distributing their independently created `.ti` programs as described in Section 2.
+
+## 5. Third-Party Components
+
+Any third-party software, libraries, or components included with or distributed alongside TITAN remain subject to their respective licenses and copyright terms.
+
+Nothing in this license overrides the rights granted by applicable third-party licenses.
+
+## 6. Termination
+
+This license remains effective until terminated.
+
+The license may be revoked by Nourddine Bakour. Any violation of its terms may result in immediate termination of the rights granted under this license.
+
+Upon termination, you must cease all use of the proprietary TITAN software and remove copies of the distributed binary in your possession, to the extent permitted by applicable law.
+
+Termination does not transfer ownership of user-created programs or independently owned intellectual property.
+
+## 7. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+
+## 8. All Rights Reserved
+
+All rights not expressly granted under this license are reserved exclusively by Nourddine Bakour.
+
+For permissions beyond the scope of this license, prior written authorization must be obtained from:
+
+**Nourddine Bakour**
+
+Copyright (c) 2026 Nourddine Bakour. All rights reserved.
